@@ -90,7 +90,7 @@ dependencies {
     implementation("androidx.glance:glance-appwidget:1.0.0")
 
     // Crash reporting
-    implementation("io.sentry:sentry-android:7.11.0")
+    implementation("io.sentry:sentry-android:8.46.0")
 
     // Debug
     debugImplementation("androidx.compose.ui:ui-tooling")
