@@ -1,0 +1,8 @@
+# Backend changes require backend team review
+/backend/ @aininja/backend
+
+# Android app changes require mobile team review
+/aininja/ @aininja/mobile
+
+# CI/CD changes require infra review
+/.github/ @aininja/infra

@@ -1,0 +1,20 @@
+Title: AINinja — AI Learning App
+Short description: Master AI engineering with interactive quizzes, code snippets, roadmaps, and more.
+
+Full description:
+AINinja is your complete AI engineering learning companion. Master prompt engineering, AI architecture, production engineering, and more through interactive learning experiences.
+
+Features:
+- Interactive quizzes with explanations
+- Curated code snippets with pro tips
+- Career roadmaps (AI/ML Engineer, Android, Frontend, Backend, Full Stack, DevOps)
+- Daily challenges to build streaks
+- Achievement system with XP rewards
+- Document management with PDF import
+- WhatsApp integration for on-the-go learning
+- Cloud progress sync
+
+Learn anytime, anywhere. Track your XP, maintain streaks, unlock achievements, and become an AI Ninja.
+
+Privacy Policy: https://aininja.app/privacy
+Support: support@aininja.app
